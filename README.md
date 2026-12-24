@@ -1,7 +1,4 @@
 # AgentFlowLaw
-No-Code Multi-Agent Framework for Legal Act Analysis
-
-# AgentFlowLaw
 
 ## A No-Code Multi-Agent Framework for Legal Act Analysis
 
@@ -222,12 +219,44 @@ The repository may include the following structure:
 AgentFlowLaw/
 │
 ├── README.md
+├── LICENSE
 │
 ├── FRAMEWORK/
 │   └── README.md
 │
-├── EXAMPLES/
-│   └── README.md
+├── PROMPTS/
+│   ├── README.md
+│   ├── PrimaryPrompt
+│   └── AgenticPrompt
 │
-└── PROMPTS/
-    └── README.md
+├── EXAMPLES/
+│   ├── README.md
+│   ├── act.pdf
+│   ├── act.md
+│   └── res.md
+│
+└── PIC/
+    ├── README.md
+    ├── agent-sh-Github.png
+    ├── Prompt_Transformation.png
+    └── res.png
+```
+
+The repository is organized into the following directories:
+
+- [FRAMEWORK/](FRAMEWORK/) — description of the AgentFlowLaw framework.
+- [PROMPTS/](PROMPTS/) — the primary prompt and the generated agentic prompt.
+- [EXAMPLES/](EXAMPLES/) — a practical example of applying AgentFlowLaw to a legal act.
+- [PIC/](PIC/) — figures illustrating the framework and the example.
+
+---
+
+## Authors
+
+**Dmytro Lande, Leonard Strashnoy**
+
+---
+
+## License
+
+This repository is licensed under the Apache License 2.0. See [LICENSE](LICENSE).
