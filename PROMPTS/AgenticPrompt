@@ -1024,7 +1024,7 @@ OUTPUT:
       "provision": "...",
       "conflicting_norm": "...",
       "conflict_type": "...",
-      "conflict_status": "CONFIRMED | POSSIBLE | UNRESOLVED",
+      "conflict_status": "CONFIRMED | POSSIBLE | UNRESOLVED | NOT_CONFIRMED",
       "argument": "...",
       "sources": ["..."],
       "uncertainty": "..."

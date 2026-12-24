@@ -1,6 +1,6 @@
 # AgentFlowLaw Example
 
-## Analysis of the EU Artificial Intelligence Act
+## Analysis of the 2021 European Commission Proposal for the EU Artificial Intelligence Act
 
 This directory contains a practical example of applying **AgentFlowLaw**
 to the analysis of a real legal act.
@@ -24,19 +24,23 @@ EU Artificial Intelligence Act
 
 ## Input Legal Act
 
-The input document is the **Artificial Intelligence Act (AI Act)** ---
-**Regulation (EU) 2024/1689**, which establishes harmonised rules on
-artificial intelligence in the European Union.
+The input document is the European Commission's proposal of **21 April
+2021** for the **Artificial Intelligence Act (AI Act)** ---
+**COM(2021) 206 final**, **2021/0106 (COD)** --- a proposal for a
+Regulation of the European Parliament and of the Council laying down
+harmonised rules on artificial intelligence.
 
-The European Parliament adopted the Artificial Intelligence Act on **13
-March 2024**. The final Regulation (EU) 2024/1689 of the European
-Parliament and of the Council is dated **13 June 2024**.
+This is the Commission's 2021 legislative proposal, not the final text
+of Regulation (EU) 2024/1689. The analysis in this example therefore
+concerns the uploaded proposal as a draft legislative act.
 
-The Act establishes a common regulatory framework for artificial
+The proposal establishes a common regulatory framework for artificial
 intelligence and is aimed at promoting trustworthy AI while addressing
 risks to health, safety, and fundamental rights.
 
 The legal act used in this example is available here:
+
+### [→ Open act.pdf](act.pdf)
 
 ### [→ Open act.md](act.md)
 
@@ -151,8 +155,11 @@ The input legal document is processed by the specialized agents defined in the A
   --------------------------------------------------------------------------------------
   File                                               Description
   -------------------------------------------------- -----------------------------------
-  **[act.md](act.md)**                             EU Artificial Intelligence Act used
-                                                     as the input legal document
+  **[act.pdf](act.pdf)**                             2021 Commission proposal for the EU
+                                                     Artificial Intelligence Act (PDF)
+
+  **[act.md](act.md)**                             Markdown version of the same input
+                                                     legal document
 
   **[PrimaryPrompt](../PROMPTS/PrimaryPrompt)**   Initial legal-analysis task
 
